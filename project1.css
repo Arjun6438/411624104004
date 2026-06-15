@@ -1,0 +1,248 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #e8f5e9, #ffffff, #e0f2f1);
+    min-height: 100vh;
+    padding: 20px;
+    color: #222;
+}
+
+/* ==========================
+   NAVIGATION BAR
+========================== */
+
+.navbar{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 18px;
+    margin-bottom: 30px;
+
+    background: rgba(255,255,255,0.7);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.navbar a{
+    text-decoration: none;
+    color: #1b5e20;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.navbar a:hover{
+    background: #2e7d32;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Desktop Navbar */
+@media (min-width:768px){
+    .navbar{
+        flex-direction: row;
+        justify-content: center;
+        gap: 40px;
+    }
+}
+
+/* ==========================
+   HEADING
+========================== */
+
+h1{
+    text-align: center;
+    margin: 25px 0;
+    font-size: 2.7rem;
+    color: #1b5e20;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.08);
+}
+
+/* ==========================
+   IMAGE
+========================== */
+
+.image{
+    display: block;
+    width: 420px;
+    max-width: 100%;
+    margin: 25px auto;
+    border-radius: 50px;   /* Change to 20px if required */
+    box-shadow: 0 12px 25px rgba(0,0,0,0.18);
+    transition: 0.4s ease;
+}
+
+.image:hover{
+    transform: scale(1.04) rotate(-1deg);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.25);
+}
+
+/* ==========================
+   VIDEO
+========================== */
+
+.video{
+    display: block;
+    width: 50vw;
+    max-width: 100%;
+    margin: 30px auto;
+    padding: 12px;
+    background: #2e7d32;   /* Same color as button */
+    border-radius: 18px;
+    box-shadow: 0 12px 25px rgba(46,125,50,0.35);
+}
+
+/* ==========================
+   TABLE
+========================== */
+
+table{
+    width: 100%;
+    max-width: 850px;
+    margin: 40px auto;
+    border-collapse: collapse;
+    overflow: hidden;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+th{
+    background: #2e7d32;
+    color: white;
+    font-size: 18px;
+    padding: 15px;
+}
+
+td{
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:nth-child(even){
+    background: #f8f8f8;
+}
+
+tr:hover{
+    background: #e8f5e9;
+    transition: 0.3s;
+}
+
+/* ==========================
+   BUTTON
+========================== */
+
+button{
+    display: block;
+    margin: 30px auto;
+    padding: 14px 35px;
+    border: none;
+    border-radius: 30px;
+    background: #2e7d32;  /* Same as video */
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(46,125,50,0.3);
+}
+
+button:hover{
+    transform: translateY(-4px) scale(1.05);
+    background: #1b5e20;
+    box-shadow: 0 12px 25px rgba(46,125,50,0.5);
+}
+
+/* ==========================
+   GRID
+========================== */
+
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.grid-item{
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(10px);
+    border-radius: 18px;
+    padding: 35px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #2e7d32;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+    transition: 0.35s;
+}
+
+.grid-item:hover{
+    transform: translateY(-8px);
+    background: #2e7d32;
+    color: white;
+    box-shadow: 0 15px 25px rgba(46,125,50,0.4);
+}
+
+/* ==========================
+   MOBILE GRID
+========================== */
+
+@media (max-width:767px){
+
+    h1{
+        font-size: 2rem;
+    }
+
+    .grid-container{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .grid-item{
+        padding: 25px;
+        font-size: 22px;
+    }
+
+    .video{
+        width: 90%;
+    }
+}
+
+/* ==========================
+   SMOOTH ANIMATION
+========================== */
+
+.image,
+.video,
+table,
+button,
+.grid-item,
+.navbar{
+    animation: fadeUp 0.8s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
